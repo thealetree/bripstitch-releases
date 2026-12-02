@@ -5,7 +5,7 @@ Embroidery made simple for a Brother SE700 and its 4" × 4" hoop. Made by Van fo
 ## Getting it
 
 1. Under **Assets** on the [newest release](../../releases/latest), click **BripStitch-…zip**.
-   It's a big download (about 250 MB) because the stitching engine comes inside.
+   It's a big download (about 150 MB) because the stitching engine comes inside.
 2. Open your **Downloads** folder and double-click the zip. **BripStitch** appears.
 3. Drag **BripStitch** into your **Applications** folder.
 4. Open it from Applications. The first time, macOS says it can't check the app,
